@@ -31,9 +31,10 @@ a:hover{
 }
 
 header{
-    width:100vw;
+    width:100vw !important;
     height: 100px;
     display:flex;
+    padding: 10px;
     align-items: center;
     justify-content: center;
     background: #ffff;
@@ -116,6 +117,7 @@ header .item a:hover {
 }
 
 .hero-section{
+    position:relative;
     height: 600px;
     background: var(--ob-primary-green);
     display: flex;
@@ -130,15 +132,30 @@ header .item a:hover {
 }
 
 .hero-section .inner-hero{
+    display: flex;
     width: 100% !important;
     height: 100% !important;
-    background: rgba(0, 0, 0, 0.61);
-    display: flex;
+    background: rgba(0, 0, 0, 0.911);
     justify-content: center;
     align-items: center;
-    text-align: center;
 }
 
+.inner-hero{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
 .inner-hero h1{
-    font-size: 4rem;
+    width: 90%;
+    font-weight: normal;
+    font-size: 3rem;
+}
+
+.inner-hero p{
+    font-weight: normal;
+    font-size: 1.5rem;
 }
