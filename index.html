@@ -1,173 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Obiloto Africa</title>
-    <link rel="icon" href="./Images/favicon.png" />
-    <link rel="stylesheet" href="./styles/General/color.css" />
-    <link rel="stylesheet" href="./styles/General/nav.css" />
-    <link rel="stylesheet" href="./styles/General/general.css" />
-    <link rel="stylesheet" href="./styles/Home/indexMain.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Lato&display=swap"
-      rel="stylesheet"
-    />
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Obiloto Africa</title>
+        <link rel="apple-touch-icon" sizes="180x180" href="plugins/images/logo.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="plugins/images/logo.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="plugins/images/logo.png">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+        <link rel="stylesheet" href="plugins/fontawesome/css/all.css">
+        <link rel="stylesheet" href="plugins/css/navbar.css">
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <div class="navbar-logo">
+                    <img width="100px" src="plugins/images/logo.png" alt="Obiloto Logo" class="logo">
+                </div>
 
-    <script src="./navScroll.js" defer></script>
-  </head>
-  <body>
-    <nav>
-      <div class="nav-wrapper">
-        <a href="./index.html" class="obt-logo">
-          <img
-            src="./Images/WhatsApp_Image_2025-05-28_at_12.30.44-removebg-preview.png"
-            alt="Obiloto-Africa-logo"
-          />
-        </a>
+                <div class="d-none d-lg-flex navbar-items">
+                    <div class="item">
+                        <a href="index.html">
+                            <i class="fa-solid fa-house"></i>
+                            Home
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a class="nav-link" href="index.html#services">
+                            <i class="fa-solid fa-bell-concierge"></i>
+                            Services
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a class="nav-link" href="about-us.html">
+                            <i class="fa-solid fa-circle-info"></i>
+                            About Us
+                        </a>
+                    </div>
+                    <div class="item-button">
+                        <a href="/contact">
+                            <i class="fa-solid fa-headset"></i>
+                            Let's talk
+                        </a>
+                    </div>
+                </div>
 
-        <div class="nav-links">
-          <ul>
-            <li>
-              <a class="home" href="./index.html">Home</a>
-            </li>
-            <li>
-              <a href="">Meet Us</a>
-            </li>
-            <li>
-              <a href="">Programmes</a>
-            </li>
-            <li>
-              <a href="">Get Involved</a>
-            </li>
-            <li>
-              <a href="">Sponsor a Child</a>
-            </li>
+                <div class="d-flex d-lg-none mobile-toggler">
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#NavModal">
+                        <i class="fa-solid fa-bars-staggered"></i>
+                        <span class="d-lg-none">Menu</span>
+                    </a>
+                </div>
 
-            <li>
-              <a href="">Contact</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-
-    <main>
-      <div class="childrenPic">
-        <div class="hero-text">
-          <h1>
-            “By investing in education, we are investing in the future of
-            Africa.”
-          </h1>
-          <p>
-            Education transforms lives — it reduces poverty and inequality,
-            boosts economic growth, and increases life chances. No country can
-            develop sustainably without investing in education.
-          </p>
-          <p class="unesco">— UNESCO Education Strategy</p>
-        </div>
-      </div>
-
-      <div class="sec-content">
-        <div class="sec-wrapper">
-          <div class="write-up">
-            <h2>Bridging the Education Divide in Humanitarian</h2>
-            <br /><br />
-            <p>
-              Settings Millions of children across Africa remain excluded from
-              quality education due to conflict, displacement, poverty, and
-              systemic inequality. The lack of inclusive, context-responsive
-              learning opportunities continues to widen the educational gap for
-              the most marginalized.
-              <br /><br />We are reshaping the future of learning in
-              crisis-affected regions by deploying innovative, tech-driven
-              educational solutions that prioritize accessibility, adaptability,
-              and equity. Our interventions are designed to meet the urgent
-              needs of displaced learners, children with disabilities,
-              out-of-school youth, and other underserved groups. <br /><br />
-              Through collaborative partnerships, evidence-based strategies, and
-              grassroots engagement, we are advancing inclusive education in
-              line with global development goals. Our efforts contribute
-              directly to
-              <strong
-                >SDG 4 (Quality Education) and SDG 8 (Decent Work and Economic
-                Growth)
-              </strong>
-              , empowering communities and fostering resilience in the face of
-              adversity. <br /><br />
-            </p>
-            <p class="tgt">
-              <em
-                >Together, we are building a future where every child learns —
-                no matter their circumstance.</em
-              >
-            </p>
-          </div>
-          <div class="little-child"></div>
-        </div>
-      </div>
-
-      <div class="parent-whyOBM">
-        <div class="whyOBM">
-          <h2>Why Obiloto-Africa Matters</h2>
-
-          <h3>
-            Education is a powerful tool for poverty alleviation. It equips
-            young minds with knowledge, skills, and opportunities, ultimately
-            fostering economic growth and community resilience.
-          </h3>
-
-          <p>
-            Breaking the cycle of poverty – Empowering young minds through
-            education creates sustainable change. Creating future leaders – A
-            well-educated youth population strengthens economies and promotes
-            social progress. Supporting global goals – Obiloto-Africa aligns
-            with SDG 4 (Quality Education) and SDG 1 (No Poverty), ensuring
-            inclusive and equitable learning opportunities.
-          </p>
-
-          <p class="quote">
-            "Education is not preparation for life; education is life itself." –
-            John Dewey
-          </p>
-        </div>
-      </div>
-
-      <div class="vision-pic">
-        <div class="fpic">
-          <div class="vision-texts">
-            <div>
-              <h2>Vision Statement</h2>
-              <p>
-                To provide scholarship opportunities and promote holistic
-                education for young minds, particularly in rural communities
-                across Africa.
-              </p>
+                <!-- Modal -->
+                <div class="modal fade" id="NavModal" tabindex="-1" aria-labelledby="NavModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <img width="100px" src="assets/images/Denzelray_Logo.png" alt="DenzelRay Logo" class="logo">
+                                <div type="button" class="btn-close" data-bs-dismiss="modal"></div>
+                            </div>
+                            <div class="modal-body">
+                                <div class="modal-line">
+                                    <a href="index.html">
+                                        <i class="fa-solid fa-house"></i>
+                                        Home
+                                    </a>
+                                </div>
+                                <div class="modal-line">
+                                    <a href="index.html#services">
+                                        <i class="fa-solid fa-bell-concierge"></i>
+                                        Services
+                                    </a>
+                                </div>
+                                <div class="modal-line">
+                                    <a href="about-us.html">
+                                        <i class="fa-solid fa-circle-info"></i>
+                                        About Us
+                                    </a>
+                                </div>
+                                <div class="modal-line">
+                                    <a href="contact-us.html" class="navbar-button">
+                                        <i class="fa-solid fa-headset"></i>
+                                        Contact
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="mobile-modal-footer"></div>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
+        </header>
 
-        <div class="sec-pic">
-          <div class="objectives">
-            <div class="com-texts">
-              <div>
-                <h2>Commitment</h2>
-                <p>
-                  Obiloto-Africa is determined to extend the same opportunities
-                  to others, ensuring that young people from disadvantaged
-                  backgrounds can realise their full potential.
-                </p>
-              </div>
+        <div class="hero-section" style="background-image: url('../../Images/children_pics/africa-6289451_1920.jpg')">
+            <div class="inner-hero">
+                <div class="container">
+                    <h1>“By investing in education, we are investing in the future of Africa.”</h1>
+                    <p>
+                        Education transforms lives — it reduces poverty and inequality,
+                        boosts economic growth, and increases life chances. No country can
+                        develop sustainably without investing in education.
+                    </p>
+                </div>
             </div>
-          </div>
         </div>
-      </div>
-    </main>
 
-    <footer></footer>
-  </body>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    </body>
 </html>
